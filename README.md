@@ -52,7 +52,7 @@ I'm an **Academic Program Manager** with **10+ years of progressive leadership**
 
 | Project | Role & Focus | Tech Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **Social Media App Capstone** | Developer & QA Lead *(2-person team)* — end-to-end social interactions & QA testing | JavaScript · React ecosystem | [gordomathurin/capstone](https://github.com/gordomathurin/capstone) |
+| **Social Media App Capstone** | Developer & QA Lead *(2-person team)* — end-to-end social interactions & QA testing | JavaScript · React ecosystem | [JalalBelsifar/animegram-capstone](https://github.com/JalalBelsifar/animegram-capstone) |
 | **AnimeGram** | Solo Developer — Instagram-style media-sharing app with auth & responsive gallery | Python · Django · Bootstrap · CSS | *(Portfolio showcase)* |
 | **Twitter Clone (Kwitter)** | Product Owner *(3-person Agile team)* — user auth, CRUD posts, profile state & infinite scroll | React · Redux · Axios | *(Portfolio showcase)* |
 | **Work It Out** | Scrum Master *(5-person Agile team)* — location-aware fitness & scheduling app | React · Redux · Node.js · Express · MongoDB | *(Portfolio showcase)* |
