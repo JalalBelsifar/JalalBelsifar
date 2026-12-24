@@ -17,7 +17,7 @@
 
 I'm an **Academic Program Manager** with **10+ years of progressive leadership** scaling online education programs, modernizing LMS/LTI ecosystems, and leading cross-functional teams across Academics, IT, Curriculum, and Learner Success.
 
-* 🎓 Currently leading end-to-end program operations at **Southern New Hampshire University (SNHU)** *(Sep 2021 – Present)* across **10 cohorts** and **500 learners** spanning Front-End, Back-End, Java, Python, and Cybersecurity tracks.
+* 🎓 Currently leading end-to-end program operations, spanning Front-End, Back-End, Java, Python, and Cybersecurity tracks.
 * ⚙️ Grounded in **Prosci change management**, **Agile/Scrum**, and applied **No-Code AI workflow automation** — turning repeatable playbooks, SOPs, and cross-system data checks (*"Do our numbers match?"*) into reliable delivery.
 * 💻 Hands-on **full-stack software engineering** background (Kenzie Academy alum, Coach, and Facilitator) — equally comfortable reviewing React/Django codebases, supporting terminal & Linux setups, and briefing executive stakeholders.
 * 🌍 **Multilingual leader** fluent in **English, French, and Arabic**, with foundational Spanish, German, Italian, Mandarin Chinese, and Korean.
@@ -31,10 +31,7 @@ I'm an **Academic Program Manager** with **10+ years of progressive leadership**
 | 🎓 **Program Scale** | **10 cohorts · 500 learners** served (40% supported with system upgrades, terminal, Linux, Zoom, InScribe & Canvas setup) | SNHU *(Sep 2021 – Present)* |
 | ✅ **Learner Delivery** | **98%** on-schedule student project completion rate | Kenzie Academy *(2021)* |
 | 💡 **Adult Ed Lift** | **80%** performance improvement across restructured adult education programs | VAI *(2014 – 2019)* |
-| 🤝 **Community Reach** | **4,000+** immigrants & refugees served · **400+** volunteer tutors · **5** staff supervised | VAI *(2011 – 2019)* |
 | 💰 **Stewardship** | **$150K+** FY18 budget managed · **$100K+** FY18 grants secured (incl. Comcast NBC Universal Digital Literacy Lab) | VAI *(FY18)* |
-| ⚖️ **Governance** | **300+** immigration legal clients represented as a BIA-Accredited Representative | VAI *(2015 – 2019)* |
-
 ---
 
 ## 🛠️ Core Stack & Operational Toolkit
@@ -97,4 +94,4 @@ I'm an **Academic Program Manager** with **10+ years of progressive leadership**
 
 Want to collaborate on **EdTech operations**, **academic program scaling**, **AI-enabled workflows**, or **cross-functional leadership**?
 
-➡️ **Connect with me on [LinkedIn](https://www.linkedin.com/in/jalalbelsifar/)** *(for inquiries and direct messaging — personal contact info intentionally omitted).*
+➡️ **Connect with me on [LinkedIn](https://www.linkedin.com/in/jalalbelsifar/)** 
