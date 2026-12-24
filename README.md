@@ -18,7 +18,7 @@
 I'm an **Academic Program Manager** with **10+ years of progressive leadership** scaling online education programs, modernizing LMS/LTI ecosystems, and leading cross-functional teams across Academics, IT, Curriculum, and Learner Success.
 
 * 🎓 Currently leading end-to-end program operations, spanning Front-End, Back-End, Java, Python, and Cybersecurity tracks.
-* ⚙️ Grounded in **Prosci change management**, **Agile/Scrum**, and applied **No-Code AI workflow automation** — turning repeatable playbooks, SOPs, and cross-system data checks into reliable delivery.
+* ⚙️ Grounded in **Agile/Scrum**
 * 💻 Hands-on **full-stack software engineering** background (Kenzie Academy alum, Coach, and Facilitator) — equally comfortable reviewing React/Django codebases, supporting terminal & Linux setups, and briefing executive stakeholders.
 * 🌍 **Multilingual leader** fluent in **English, French, and Arabic**, with foundational Spanish, German, Italian, Mandarin Chinese, and Korean.
 
@@ -28,10 +28,8 @@ I'm an **Academic Program Manager** with **10+ years of progressive leadership**
 
 | Domain | Verified Outcome | Organization |
 | :--- | :--- | :--- |
-| 🎓 **Program Scale** | **10 cohorts · 500 learners** served (40% supported with system upgrades, terminal, Linux, Zoom, InScribe & Canvas setup) | SNHU *(Sep 2021 – Present)* |
-| ✅ **Learner Delivery** | **98%** on-schedule student project completion rate | Kenzie Academy *(2021)* |
-| 💡 **Adult Ed Lift** | **80%** performance improvement across restructured adult education programs | VAI *(2014 – 2019)* |
-| 💰 **Stewardship** | **$150K+** FY18 budget managed · **$100K+** FY18 grants secured (incl. Comcast NBC Universal Digital Literacy Lab) | VAI *(FY18)* |
+| 🎓 **Program Scale** | **10 cohorts · 500 learners** served (40% supported with system upgrades, terminal, Linux, Zoom, InScribe & Canvas setup) | Kenzie Academy |
+| 💰 **Stewardship** | **$150K+** FY18 budget managed · **$100K+** FY18 grants secured (incl. Comcast NBC Universal Digital Literacy Lab) | VAI |
 ---
 
 ## 🛠️ Core Stack & Operational Toolkit
@@ -63,10 +61,10 @@ I'm an **Academic Program Manager** with **10+ years of progressive leadership**
 
 ### Education
 
-* 🎓 **University of Illinois at Chicago (UIC)** — B.A., Liberal Arts & Sciences (French & Francophone Studies), *Magna Cum Laude* & College Honors *(Dec 2011)*
-* 🎓 **Harold Washington College** — Associate in Arts (AA), *With High Honors* *(May 2008)*
-* 💻 **Kenzie Academy** — Full-Stack Web Development *(Jan 2021)* & Front-End Web Development *(Jul 2020)* Certificates
-* 🌍 **Universidad de Salamanca (Spain)** — Diploma, Advanced Spanish Language & Culture *(Jul 2007)* · **Xi'an International Studies University (China)** — Intensive Chinese Language & Culture Certificate *(Nov 2008)*
+* 💻 **Kenzie Academy** — Full-Stack Web Development *(Jan 2021)* & Font-End Web Development *(Jul 2020)*
+* 🎓 **University of Illinois at Chicago (UIC)** — B.A., Liberal Arts & Sciences (French & Francophone Studies) *(Dec 2011)*
+* 🌍 **Universidad de Salamanca (Spain)** — Advanced Spanish Language & Culture *(Jul 2007)* · **Xi'an International Studies University (China)** — Intensive Chinese Language & Culture *(Nov 2008)*
+* 🎓 **Harold Washington College** — Associate in Arts *(May 2008)*
 
 ### Selected Certifications
 
