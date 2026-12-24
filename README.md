@@ -18,7 +18,7 @@ I'm an **Academic Program Manager** with **10+ years of leadership** scaling onl
 
 * 🎓 Lead end-to-end cohort operations across Front-End, Back-End, Java, Python, and Cybersecurity tracks.
 * ⚙️ Grounded in **Agile/Scrum** and **No-Code AI workflow automation** — turning SOPs, playbooks, and cross-system data checks into reliable delivery.
-* 💻 Hands-on **full-stack engineering** background (Kenzie Academy alum, Coach, and Facilitator) — comfortable reviewing React/Django code, supporting Linux and terminal setups, and briefing executives.
+* 💻 Hands-on **full-stack engineering** background (Kenzie Academy alum, Coach, Facilitator, SE Lead) — Developing  Python/Django, Javascript/Java, supporting Windows, Mac OS, Linux, and terminal setups.
 * 🌍 **Multilingual leader** fluent in **English, French, and Arabic**, with foundational Spanish, German, Italian.
 
 ## 🛠️ Core Stack & Operational Toolkit
@@ -80,4 +80,4 @@ I'm an **Academic Program Manager** with **10+ years of leadership** scaling onl
 
 Interested in **EdTech operations**, **academic program scaling**, **AI-enabled workflows**, or **cross-functional leadership**?
 
-➡️ Reach out on **[LinkedIn](https://www.linkedin.com/in/jalalbelsifar/)** for inquiries and direct messaging.
+➡️ Reach out on **[LinkedIn](https://www.linkedin.com/in/jalalbelsifar/)**
