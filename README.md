@@ -51,19 +51,21 @@ I'm an **Academic Program Manager** with **10+ years of leadership** scaling onl
 ## 🏆 Education & Key Credentials
 
 ### Education
-* 🎓 **University of Illinois at Chicago (UIC)** — B.A., Liberal Arts & Sciences (French & Francophone Studies), *Magna Cum Laude* & College Honors *(Dec 2011)*
-* 🎓 **Harold Washington College** — Associate in Arts (AA), *With High Honors* *(May 2008)*
-* 💻 **Kenzie Academy** — Full-Stack Web Development *(Jan 2021)* & Front-End Web Development *(Jul 2020)* Certificates
-* 🌍 **Universidad de Salamanca (Spain)** — Diploma, Advanced Spanish Language & Culture *(Jul 2007)* · **Xi'an International Studies University (China)** — Intensive Chinese Language & Culture Certificate *(Nov 2008)*
+* 💻 **Kenzie Academy** — Full-Stack Web Development & Front-End Web Development Certificates
+* 🎓 **University of Illinois at Chicago (UIC)** — B.A., Liberal Arts & Sciences (French & Francophone Studies)
+* 🎓 **Harold Washington College** — Associate in Arts (AA)
+* 🌍 **Universidad de Salamanca (Spain)** — Diploma in Advanced Spanish Language & Culture
+* 🌍 **Xi'an International Studies University (China)** — Intensive Chinese Language & Culture Certificate
+* 🌍 **Université Ibn Tofaïl (CMorocco)** — Letters Certificate
 
 ### Selected Certifications
-* **Registered Scrum Basics™** — Scrum Inc. *(Sep 2025, ID: RSB-0197219)*
-* **Atlassian Confluence Fundamentals Badge** — Atlassian University *(Mar 2024)*
-* **Program Management for IT Professionals** — LinkedIn Learning *(Mar 2024)*
-* **Python Essential Training: Functions** — LinkedIn Learning *(Sep 2024)*
-* **Prosci Understanding & Taking Control of Change** — Compass / Prosci *(Jul 2023)*
-* **SNHU FERPA Training** *(Feb 2023)* & **Information Security Awareness** *(Nov 2022)*
-* **TESOL/TEFL Certificate** *(Jul 2014)* · **CLINIC Introduction to Immigration Law Practice** *(Feb 2015)*
+* **Registered Scrum Basics™** — Scrum Inc. 
+* **Atlassian Confluence Fundamentals Badge** — Atlassian University
+* **Program Management for IT Professionals** — LinkedIn Learning 
+* **Prosci Understanding & Taking Control of Change** — Compass / Prosci 
+* **SNHU FERPA Training** & **Information Security** 
+* **TESOL/TEFL Certificate**
+* **CLINIC Introduction to Immigration Law Practice**
 
 ---
 
