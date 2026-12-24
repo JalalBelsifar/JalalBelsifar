@@ -4,7 +4,7 @@
 
 # 👋 Hi, I'm Jalal Belsifar
 
-### Director of Academic & Tech Programs | Program Lifecycle, LMS & AI-Enabled Operations |⚡️ 
+### Director of Academic & Tech Programs | Program Lifecycle, LMS & AI-Enabled Operations | ⚡️ 
 
 *Executive-minded program leader bridging higher-education operations, EdTech/LMS ecosystems, and full-stack software fluency.*
 
@@ -18,7 +18,7 @@ I'm an **Academic Program Manager** with **10+ years of leadership** scaling onl
 
 * 🎓 Lead end-to-end cohort operations across Front-End, Back-End, Java, Python, and Cybersecurity tracks.
 * ⚙️ Grounded in **Agile/Scrum** and **No-Code AI workflow automation** — turning SOPs, playbooks, and cross-system data checks into reliable delivery.
-* 💻 Hands-on **full-stack engineering** background (Kenzie Academy alum, Coach, Facilitator, SE Lead) — Developing  Python/Django, Javascript/Java, supporting Windows, Mac OS, Linux, and terminal setups.
+* 💻 Hands-on **full-stack engineering** background (Kenzie Academy alum, Coach, Facilitator, SE Lead) — Developing Python/Django, JavaScript/Java, supporting Windows, Mac OS, Linux, and terminal setups.
 * 🌍 **Multilingual leader** fluent in **English, French, and Arabic**, with foundational Spanish, German, Italian.
 
 ## 🛠️ Core Stack & Operational Toolkit
@@ -56,7 +56,7 @@ I'm an **Academic Program Manager** with **10+ years of leadership** scaling onl
 * 🎓 **Harold Washington College** — Associate in Arts (AA)
 * 🌍 **Universidad de Salamanca (Spain)** — Diploma in Advanced Spanish Language & Culture
 * 🌍 **Xi'an International Studies University (China)** — Intensive Chinese Language & Culture Certificate
-* 🌍 **Université Ibn Tofaïl (CMorocco)** — Letters Certificate
+* 🌍 **Université Ibn Tofaïl (Morocco)** — Letters Certificate
 
 ### Selected Certifications
 * **Registered Scrum Basics™** — Scrum Inc. 
