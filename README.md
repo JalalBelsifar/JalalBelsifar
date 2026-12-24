@@ -52,13 +52,11 @@ I'm an **Academic Program Manager** with **10+ years of progressive leadership**
 
 | Project | Role & Focus | Tech Stack | App |
 | :--- | :--- | :--- | :---: |
-| **Social Media App Capstone** | Developer & QA Lead *(2-person team)* — end-to-end social interactions & QA testing | JavaScript · React ecosystem | <a href="https://github.com/JalalBelsifar/animegram-capstone"><img src="./assets/capstone-app.jpg" width="140" alt="Social Media App Capstone" /></a> |
-| **AnimeGram** | Solo Developer — Instagram-style media-sharing app with auth & responsive gallery | Python · Django · Bootstrap · CSS | <img src="./assets/animegram-app.jpg" width="140" alt="AnimeGram" /> |
+| **Social Media App Capstone** | AnimeGram Developped & QA Lead — end-to-end social interactions & QA testing | Python · Django · Bootstrap · CSS  | <a href="https://github.com/JalalBelsifar/animegram-capstone"><img src="./assets/capstone-app.jpg" width="140" alt="Social Media App Capstone" /></a> |
 | **Twitter Clone (Kwitter)** | Product Owner *(3-person Agile team)* — user auth, CRUD posts, profile state & infinite scroll | React · Redux · Axios | <img src="./assets/kwitter-app.jpg" width="140" alt="Twitter Clone (Kwitter)" /> |
 | **Work It Out** | Scrum Master *(5-person Agile team)* — location-aware fitness & scheduling app | React · Redux · Node.js · Express · MongoDB | <img src="./assets/work-it-out-app.jpg" width="140" alt="Work It Out" /> |
 | **socialGlot** | Creator — Multilingual social language-exchange web app *(Private repo)* | Python · Django | <img src="./assets/socialglot-app.jpg" width="140" alt="socialGlot" /> |
-| **Vividisque** | Collaborator — Visual media discovery web app *(Private repo)* | Python | <img src="./assets/vividisque-app.jpg" width="140" alt="Vividisque" /> |
-
+| **Vividisque** | Collaborator — Visual media discovery web app *(Private repo)* | Python | <img src="./assets/animegram-app.jpg" width="140" alt="AnimeGram" /> |
 ---
 
 ## 🏆 Education & Key Credentials
