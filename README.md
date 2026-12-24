@@ -22,16 +22,6 @@ I'm an **Academic Program Manager** with **10+ years of progressive leadership**
 * 💻 Hands-on **full-stack software engineering** background (Kenzie Academy alum, Coach, and Facilitator) — equally comfortable reviewing React/Django codebases, supporting terminal & Linux setups, and briefing executive stakeholders.
 * 🌍 **Multilingual leader** fluent in **English, French, and Arabic**, with foundational Spanish, German, Italian, Mandarin Chinese, and Korean.
 
----
-
-## 📊 Verified Impact Highlights
-
-| Domain | Verified Outcome | Organization |
-| :--- | :--- | :--- |
-| 🎓 **Program Scale** | **10 cohorts · 500 learners** served (40% supported with system upgrades, terminal, Linux, Zoom, InScribe & Canvas setup) | Kenzie Academy |
-| 💰 **Stewardship** | **$150K+** FY18 budget managed · **$100K+** FY18 grants secured (incl. Comcast NBC Universal Digital Literacy Lab) | VAI |
----
-
 ## 🛠️ Core Stack & Operational Toolkit
 
 ### Programming & Web Development
