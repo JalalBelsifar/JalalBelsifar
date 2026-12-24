@@ -18,7 +18,7 @@
 I'm an **Academic Program Manager** with **10+ years of progressive leadership** scaling online education programs, modernizing LMS/LTI ecosystems, and leading cross-functional teams across Academics, IT, Curriculum, and Learner Success.
 
 * 🎓 Currently leading end-to-end program operations, spanning Front-End, Back-End, Java, Python, and Cybersecurity tracks.
-* ⚙️ Grounded in **Prosci change management**, **Agile/Scrum**, and applied **No-Code AI workflow automation** — turning repeatable playbooks, SOPs, and cross-system data checks (*"Do our numbers match?"*) into reliable delivery.
+* ⚙️ Grounded in **Prosci change management**, **Agile/Scrum**, and applied **No-Code AI workflow automation** — turning repeatable playbooks, SOPs, and cross-system data checks into reliable delivery.
 * 💻 Hands-on **full-stack software engineering** background (Kenzie Academy alum, Coach, and Facilitator) — equally comfortable reviewing React/Django codebases, supporting terminal & Linux setups, and briefing executive stakeholders.
 * 🌍 **Multilingual leader** fluent in **English, French, and Arabic**, with foundational Spanish, German, Italian, Mandarin Chinese, and Korean.
 
