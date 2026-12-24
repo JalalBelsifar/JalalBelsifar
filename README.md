@@ -58,7 +58,7 @@ I'm an **Academic Program Manager** with **10+ years of leadership** scaling onl
 | **AnimeGram** | Solo Developer — Instagram-style media app with auth & responsive gallery | Python · Django · Bootstrap · CSS | <img src="./assets/animegram-app.jpg" width="140" alt="AnimeGram" /> |
 | **Twitter Clone (Kwitter)** | Product Owner *(3-person Agile team)* — auth, CRUD posts, profile state & infinite scroll | React · Redux · Axios | <img src="./assets/kwitter-app.jpg" width="140" alt="Twitter Clone (Kwitter)" /> |
 | **Work It Out** | Scrum Master *(5-person Agile team)* — location-aware fitness & scheduling app | React · Redux · Node.js · Express · MongoDB | <img src="./assets/work-it-out-app.jpg" width="140" alt="Work It Out" /> |
-| **socialGlot** | Creator — multilingual social language-exchange web app *(Private repo)* | Python · Django | <img src="./assets/socialglot-app.jpg" width="140" alt="socialGlot" /> |
+| **socialGlot** | Creator — multilingual social language-exchange web app | Python · Django | <a href="https://github.com/JalalBelsifar/socialglot-app"><img src="./assets/socialglot-app.jpg" width="140" alt="socialGlot" /></a> |
 | **Vividisque** | Collaborator — visual media discovery web app *(Private repo)* | Python | <img src="./assets/vividisque-app.jpg" width="140" alt="Vividisque" /> |
 
 ---
