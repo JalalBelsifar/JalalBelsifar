@@ -1,5 +1,8 @@
 <div align="center">
-
+<p align="center">
+   <img src="./Avatar.gif" width="420" alt="Jalal Belsifar" />
+</p>  
+  
 # 👋 Hi, I'm Jalal Belsifar
 
 ### Director of Academic & Tech Programs | Program Lifecycle, LMS & AI-Enabled Operations | Multilingual Leader (EN · FR · AR)
