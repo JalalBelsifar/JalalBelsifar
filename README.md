@@ -50,13 +50,14 @@ I'm an **Academic Program Manager** with **10+ years of progressive leadership**
 
 ## 💻 Featured Software Projects
 
-| Project | Role & Focus | Tech Stack | Link |
-| :--- | :--- | :--- | :--- |
-| **Social Media App Capstone** | Developer & QA Lead *(2-person team)* — end-to-end social interactions & QA testing | JavaScript · React ecosystem | [JalalBelsifar/animegram-capstone](https://github.com/JalalBelsifar/animegram-capstone) |
-| **AnimeGram** | Solo Developer — Instagram-style media-sharing app with auth & responsive gallery | Python · Django · Bootstrap · CSS | *(Portfolio showcase)* |
-| **Twitter Clone (Kwitter)** | Product Owner *(3-person Agile team)* — user auth, CRUD posts, profile state & infinite scroll | React · Redux · Axios | *(Portfolio showcase)* |
-| **Work It Out** | Scrum Master *(5-person Agile team)* — location-aware fitness & scheduling app | React · Redux · Node.js · Express · MongoDB | *(Portfolio showcase)* |
-| **Python Systems & TDD Labs** | Individual Engineering Exercises — file watching (`se-q3-dirwatcher`), API/tracking (`se-q3-iss`), TDD (`se-q3-tdd`), performance tuning (`se-q3-tuneup`) | Python · Unit Testing | [View Repositories](https://github.com/JalalBelsifar?tab=repositories) |
+| Project | Role & Focus | Tech Stack | App |
+| :--- | :--- | :--- | :---: |
+| **Social Media App Capstone** | Developer & QA Lead *(2-person team)* — end-to-end social interactions & QA testing | JavaScript · React ecosystem | <a href="https://github.com/JalalBelsifar/animegram-capstone"><img src="./assets/capstone-app.jpg" width="140" alt="Social Media App Capstone" /></a> |
+| **AnimeGram** | Solo Developer — Instagram-style media-sharing app with auth & responsive gallery | Python · Django · Bootstrap · CSS | <img src="./assets/animegram-app.jpg" width="140" alt="AnimeGram" /> |
+| **Twitter Clone (Kwitter)** | Product Owner *(3-person Agile team)* — user auth, CRUD posts, profile state & infinite scroll | React · Redux · Axios | <img src="./assets/kwitter-app.jpg" width="140" alt="Twitter Clone (Kwitter)" /> |
+| **Work It Out** | Scrum Master *(5-person Agile team)* — location-aware fitness & scheduling app | React · Redux · Node.js · Express · MongoDB | <img src="./assets/work-it-out-app.jpg" width="140" alt="Work It Out" /> |
+| **socialGlot** | Creator — Multilingual social language-exchange web app *(Private repo)* | Python · Django | <img src="./assets/socialglot-app.jpg" width="140" alt="socialGlot" /> |
+| **Vividisque** | Collaborator — Visual media discovery web app *(Private repo)* | Python | <img src="./assets/vividisque-app.jpg" width="140" alt="Vividisque" /> |
 
 ---
 
