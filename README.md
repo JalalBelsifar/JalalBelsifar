@@ -16,25 +16,10 @@
 
 I'm an **Academic Program Manager** with **10+ years of leadership** scaling online education programs, modernizing LMS/LTI ecosystems, and aligning Academics, IT, Curriculum, and Learner Success teams.
 
-* 🎓 Leading end-to-end cohort operations at **Southern New Hampshire University (SNHU)** *(Sep 2021 – Present)* across Front-End, Back-End, Java, Python, and Cybersecurity tracks.
-* ⚙️ Grounded in **Prosci change management**, **Agile/Scrum**, and **No-Code AI workflow automation** — turning SOPs, playbooks, and cross-system data checks (*"Do our numbers match?"*) into reliable delivery.
+* 🎓 Lead end-to-end cohort operations across Front-End, Back-End, Java, Python, and Cybersecurity tracks.
+* ⚙️ Grounded in **Agile/Scrum** and **No-Code AI workflow automation** — turning SOPs, playbooks, and cross-system data checks into reliable delivery.
 * 💻 Hands-on **full-stack engineering** background (Kenzie Academy alum, Coach, and Facilitator) — comfortable reviewing React/Django code, supporting Linux and terminal setups, and briefing executives.
-* 🌍 **Multilingual leader** fluent in **English, French, and Arabic**, with foundational Spanish, German, Italian, Mandarin Chinese, and Korean.
-
----
-
-## 📊 Verified Impact Highlights
-
-| Domain | Verified Outcome | Organization |
-| :--- | :--- | :--- |
-| 🎓 **Program Scale** | **10 cohorts · 500 learners** served *(40% supported with system upgrades, terminal, Linux, Zoom, InScribe & Canvas setup)* | SNHU *(Sep 2021 – Present)* |
-| ✅ **Learner Delivery** | **98%** on-schedule student project completion rate | Kenzie Academy *(2021)* |
-| 💡 **Adult Ed Lift** | **80%** performance improvement across restructured adult education programs | VAI *(2014 – 2019)* |
-| 🤝 **Community Reach** | **4,000+** immigrants & refugees served · **400+** volunteer tutors · **5** staff supervised | VAI *(2011 – 2019)* |
-| 💰 **Stewardship** | **$150K+** FY18 budget managed · **$100K+** FY18 grants secured *(incl. Comcast NBC Universal Digital Literacy Lab)* | VAI *(FY18)* |
-| ⚖️ **Governance** | **300+** immigration legal clients represented as a BIA-Accredited Representative | VAI *(2015 – 2019)* |
-
----
+* 🌍 **Multilingual leader** fluent in **English, French, and Arabic**, with foundational Spanish, German, Italian.
 
 ## 🛠️ Core Stack & Operational Toolkit
 
@@ -87,7 +72,7 @@ I'm an **Academic Program Manager** with **10+ years of leadership** scaling onl
 | Tier | Languages |
 | :--- | :--- |
 | **Native / Bilingual** | 🇺🇸 English · 🇫🇷 French · 🇲🇦 Arabic |
-| **Foundational / Certified Study** | 🇪🇸 Spanish · 🇩🇪 German · 🇮🇹 Italian · 🇨🇳 Mandarin Chinese · 🇰🇷 Korean |
+| **Foundational / Certified Study** | 🇪🇸 Spanish · 🇩🇪 German · 🇮🇹 Italian |
 
 ---
 
