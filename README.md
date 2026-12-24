@@ -4,7 +4,7 @@
 
 # 👋 Hi, I'm Jalal Belsifar
 
-### Director of Academic & Tech Programs | Program Lifecycle, LMS & AI-Enabled Operations | Multilingual Leader (EN · FR · AR)
+### Director of Academic & Tech Programs | Program Lifecycle, LMS & AI-Enabled Operations |  🚀 
 
 *Executive-minded program leader bridging higher-education operations, EdTech/LMS ecosystems, and full-stack software fluency.*
 
