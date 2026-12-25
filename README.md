@@ -79,7 +79,6 @@ I'm an **Academic Program Manager** with **10+ years of leadership** scaling onl
 * **Prosci Understanding & Taking Control of Change** — Compass / Prosci 
 * **SNHU FERPA Training** & **Information Security** 
 * **TESOL/TEFL Certificate**
-* **CLINIC Introduction to Immigration Law Practice**
 
 <p align="center"><picture><img src="./assets/violet-divider.svg" width="100%" alt="" /></picture></p>
 
