@@ -1,4 +1,5 @@
 <p align="center"><picture><img src="./assets/violet-divider.svg" width="100%" alt="" /></picture></p>
+*Executive-minded program leader bridging higher-education operations, EdTech/LMS ecosystems, and full-stack software fluency.*
 <div align="center">
 
 <p align="center">
@@ -11,7 +12,6 @@
 
 ### Director of Academic & Tech Programs | Program Lifecycle, LMS & AI-Enabled Operations | ⚡️ 
 
-*Executive-minded program leader bridging higher-education operations, EdTech/LMS ecosystems, and full-stack software fluency.*
 <p align="center">
  <picture> <img src="https://readme-typing-svg.demolab.com?font=Ubuntu&weight=700&size=18&pause=1200&color=70a5fd&center=true&vCenter=true&width=640&height=36&lines=Southern+New+Hampshire+University;Kenzie+Academy;University+of+Illinois+at+Chicago+%28UIC%29;Harold+Washington+College;Universidad+de+Salamanca;Xi%27an+International+Studies+University;Universit%C3%A9+Ibn+Tofa%C3%AFl" alt="Typing SVG" /></picture>
 </p>
