@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/violet-divider.svg" width="100%" alt="" /></p>
+<p align="center"><picture><img src="./assets/violet-divider.svg" width="100%" alt="" /></picture></p>
 <div align="center">
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 </div>
 
-<p align="center"><img src="./assets/violet-divider.svg" width="100%" alt="" /></p>
+<p align="center"><picture><img src="./assets/violet-divider.svg" width="100%" alt="" /></picture></p>
 
 ## 🚀 About Me
 
@@ -41,7 +41,7 @@ I'm an **Academic Program Manager** with **10+ years of leadership** scaling onl
 * **AI & Automation:** No-Code AI Workflow Automation · Zapier · LLM API Integration (GPT-4) · Prompt Engineering
 * **Systems & Version Control:** Git · GitHub · GitHub Classroom · Linux · Terminal Workflows · Zsh/tmux
 
-<p align="center"><img src="./assets/violet-divider.svg" width="100%" alt="" /></p>
+<p align="center"><picture><img src="./assets/violet-divider.svg" width="100%" alt="" /></picture></p>
 
 ## 💻 Featured Software Projects
 
@@ -54,7 +54,7 @@ I'm an **Academic Program Manager** with **10+ years of leadership** scaling onl
 | **socialGlot** | Creator — multilingual social language-exchange web app | Python · Django | <a href="https://github.com/JalalBelsifar/socialglot-app"><img src="./assets/socialglot-app.jpg" width="140" alt="socialGlot" /></a> |
 | **Vividisque** | Collaborator — visual media discovery web app *(Private repo)* | Python | <img src="./assets/vividisque-app.jpg" width="140" alt="Vividisque" /> |
 
-<p align="center"><img src="./assets/violet-divider.svg" width="100%" alt="" /></p>
+<p align="center"><picture><img src="./assets/violet-divider.svg" width="100%" alt="" /></picture></p>
 
 ## 🏆 Education & Key Credentials
 
@@ -75,7 +75,7 @@ I'm an **Academic Program Manager** with **10+ years of leadership** scaling onl
 * **TESOL/TEFL Certificate**
 * **CLINIC Introduction to Immigration Law Practice**
 
-<p align="center"><img src="./assets/violet-divider.svg" width="100%" alt="" /></p>
+<p align="center"><picture><img src="./assets/violet-divider.svg" width="100%" alt="" /></picture></p>
 
 ## 🌍 Global & Multilingual Edge
 
@@ -84,11 +84,10 @@ I'm an **Academic Program Manager** with **10+ years of leadership** scaling onl
 | **Native / Bilingual** | 🇺🇸 English · 🇫🇷 French · 🇲🇦 Arabic |
 | **Foundational / Certified Study** | 🇪🇸 Spanish · 🇩🇪 German · 🇮🇹 Italian |
 
-<p align="center"><img src="./assets/violet-divider.svg" width="100%" alt="" /></p>
 
 ## 📬 Connect
 
 Interested in **EdTech operations**, **academic program scaling**, **AI-enabled workflows**, or **cross-functional leadership**?
 
 ➡️ Reach out on **[LinkedIn](https://www.linkedin.com/in/jalalbelsifar/)**
-<p align="center"><img src="./assets/violet-divider.svg" width="100%" alt="" /></p>
+<p align="center"><picture><img src="./assets/violet-divider.svg" width="100%" alt="" /></picture></p>
