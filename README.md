@@ -32,14 +32,14 @@ I'm an **Academic Program Manager** with **10+ years of leadership** scaling onl
 ## 🛠️ Core Stack & Operational Toolkit
 
 ### Programming & Web Development
-* **Languages & Frameworks:** JavaScript (ES6+) · React · Redux · Node.js · Express · Python · Django · Java · HTML5 · CSS3 · Bootstrap
-* **Databases:** MongoDB · SQLite · PostgreSQL
+* **Languages & Frameworks:** 🟨 JavaScript (ES6+) · ⚛️ React · 🟣 Redux · 🟩 Node.js · 🚂 Express · 🐍 Python · 🌿 Django · ☕ Java · 🧱 HTML5 · 🎨 CSS3 · 🅱️ Bootstrap
+* **Databases:** 🍃 MongoDB · 🗄️ SQLite · 🐘 PostgreSQL
 
 ### EdTech, LMS/LTI & Program Operations
-* **LMS & Learner Ecosystems:** Instructure Canvas · MyKenzie · Zoom LTI · InScribe · Classe365 · Slack
-* **Delivery, Governance & CRM:** Jira · Confluence · Airtable · Asana · Salesforce CRM · Microsoft 365 · Prosci Change Management · Agile/Scrum
-* **AI & Automation:** No-Code AI Workflow Automation · Zapier · LLM API Integration (GPT-4) · Prompt Engineering
-* **Systems & Version Control:** Git · GitHub · GitHub Classroom · Linux · Terminal Workflows · Zsh/tmux
+* **LMS & Learner Ecosystems:** 🎓 Instructure Canvas · 📚 MyKenzie · 🎥 Zoom LTI · 💬 InScribe · 🏫 Classe365 · 💡 Slack
+* **Delivery, Governance & CRM:** 📌 Jira · 📝 Confluence · 📊 Airtable · ✅ Asana · ☁️ Salesforce CRM · 📎 Microsoft 365 · 🔄 Prosci Change Management · 🏃 Agile/Scrum
+* **AI & Automation:** 🤖 No-Code AI Workflow Automation · ⚡ Zapier · 🧠 LLM API Integration (GPT-4) · ✨ Prompt Engineering
+* **Systems & Version Control:** 🔀 Git · 🐙 GitHub · 🏫 GitHub Classroom · 🐧 Linux · ⌨️ Terminal Workflows · 🐚 Zsh/tmux
 
 <p align="center"><picture><img src="./assets/violet-divider.svg" width="100%" alt="" /></picture></p>
 
