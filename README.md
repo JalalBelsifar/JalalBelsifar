@@ -11,6 +11,9 @@
 ### Director of Academic & Tech Programs | Program Lifecycle, LMS & AI-Enabled Operations | ⚡️ 
 
 *Executive-minded program leader bridging higher-education operations, EdTech/LMS ecosystems, and full-stack software fluency.*
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&pause=1200&color=8B5CF6&center=true&vCenter=true&width=520&height=32&lines=Director+of+Academic+%26+Tech+Programs;LMS+%26+AI-Enabled+Operations;Multilingual+Leader+%C2%B7+EN+%C2%B7+FR+%C2%B7+AR;Python+%C2%B7+Django+%C2%B7+JavaScript+%C2%B7+QA" alt="Typing SVG" />
+</p>
 
 </div>
 
