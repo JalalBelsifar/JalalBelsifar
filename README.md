@@ -1,9 +1,10 @@
+<p align="center"><img src="./assets/violet-divider.svg" width="100%" alt="" /></p>
 <div align="center">
 
 <p align="center">
   <img src="./Avatar.gif" height="195" alt="Jalal Belsifar" />
   &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api?username=JalalBelsifar&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" height="195" alt="Jalal Belsifar GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=JalalBelsifar&show_icons=true&theme=tokyonight&hide_border=false&border_color=8B5CF6&hide_rank=true" height="195" alt="Jalal Belsifar GitHub Stats" />
 </p>
 
 # 👋 Hi, I'm Jalal Belsifar
@@ -90,3 +91,4 @@ I'm an **Academic Program Manager** with **10+ years of leadership** scaling onl
 Interested in **EdTech operations**, **academic program scaling**, **AI-enabled workflows**, or **cross-functional leadership**?
 
 ➡️ Reach out on **[LinkedIn](https://www.linkedin.com/in/jalalbelsifar/)**
+<p align="center"><img src="./assets/violet-divider.svg" width="100%" alt="" /></p>
