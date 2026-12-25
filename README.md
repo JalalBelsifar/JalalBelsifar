@@ -84,6 +84,13 @@ I'm an **Academic Program Manager** with **10+ years of leadership** scaling onl
 | **Native / Bilingual** | 🇺🇸 English · 🇫🇷 French · 🇲🇦 Arabic |
 | **Foundational / Certified Study** | 🇪🇸 Spanish · 🇩🇪 German · 🇮🇹 Italian |
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JalalBelsifar/JalalBelsifar/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JalalBelsifar/JalalBelsifar/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/JalalBelsifar/JalalBelsifar/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
 
 ## 📬 Connect
 
