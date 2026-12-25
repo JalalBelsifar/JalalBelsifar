@@ -78,6 +78,12 @@ I'm an **Academic Program Manager** with **10+ years of leadership** scaling onl
 
 ---
 
+## 📈 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=JalalBelsifar&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" alt="Jalal Belsifar GitHub Stats" />
+</p>
+
 ## 📬 Connect
 
 Interested in **EdTech operations**, **academic program scaling**, **AI-enabled workflows**, or **cross-functional leadership**?
