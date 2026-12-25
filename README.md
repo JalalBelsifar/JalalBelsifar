@@ -1,5 +1,5 @@
-<p align="center"><picture><img src="./assets/violet-divider.svg" width="100%" alt="" /></picture></p>
 *Executive-minded program leader bridging higher-education operations, EdTech/LMS ecosystems, and full-stack software fluency.*
+<p align="center"><picture><img src="./assets/violet-divider.svg" width="100%" alt="" /></picture></p>
 <div align="center">
 
 <p align="center">
