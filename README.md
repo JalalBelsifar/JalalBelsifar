@@ -10,7 +10,13 @@
 
 # 👋 Hi, I'm Jalal Belsifar
 
-### Director of Academic & Tech Programs | Program Lifecycle, LMS & AI-Enabled Operations | ⚡️ 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JalalBelsifar/JalalBelsifar/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JalalBelsifar/JalalBelsifar/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/JalalBelsifar/JalalBelsifar/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</p>
 
 <p align="center">
  <picture> <img src="https://readme-typing-svg.demolab.com?font=Ubuntu&weight=700&size=18&pause=1200&color=70a5fd&center=true&vCenter=true&width=640&height=36&lines=Southern+New+Hampshire+University;Kenzie+Academy;University+of+Illinois+at+Chicago+%28UIC%29;Harold+Washington+College;Universidad+de+Salamanca;Xi%27an+International+Studies+University;Universit%C3%A9+Ibn+Tofa%C3%AFl" alt="Typing SVG" /></picture>
@@ -83,14 +89,6 @@ I'm an **Academic Program Manager** with **10+ years of leadership** scaling onl
 | :--- | :--- |
 | **Native / Bilingual** | 🇺🇸 English · 🇫🇷 French · 🇲🇦 Arabic |
 | **Foundational / Certified Study** | 🇪🇸 Spanish · 🇩🇪 German · 🇮🇹 Italian |
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JalalBelsifar/JalalBelsifar/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JalalBelsifar/JalalBelsifar/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/JalalBelsifar/JalalBelsifar/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
 
 ## 📬 Connect
 
