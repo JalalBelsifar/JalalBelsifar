@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="./Avatar.gif" width="420" alt="Jalal Belsifar" />
+<p align="center">
+  <img src="./Avatar.gif" height="195" alt="Jalal Belsifar" />
+  &nbsp;&nbsp;
+  <img src="https://github-readme-stats.vercel.app/api?username=JalalBelsifar&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" height="195" alt="Jalal Belsifar GitHub Stats" />
+</p>
 
 # 👋 Hi, I'm Jalal Belsifar
 
@@ -77,12 +81,6 @@ I'm an **Academic Program Manager** with **10+ years of leadership** scaling onl
 | **Foundational / Certified Study** | 🇪🇸 Spanish · 🇩🇪 German · 🇮🇹 Italian |
 
 ---
-
-## 📈 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JalalBelsifar&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" alt="Jalal Belsifar GitHub Stats" />
-</p>
 
 ## 📬 Connect
 
