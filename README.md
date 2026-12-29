@@ -3,7 +3,7 @@
 <div align="center">
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JalalBelsifar&show_icons=true&theme=tokyonight&hide_border=false&border_color=8B5CF6&hide_rank=true" height="195" alt="Jalal Belsifar GitHub Stats" />
+  <picture><img src="./assets/github-stats.svg" height="195" alt="Jalal Belsifar GitHub Stats" /></picture>
   &nbsp;&nbsp;
   <img src="./Avatar.gif" height="195" alt="Jalal Belsifar" />
 </p>
