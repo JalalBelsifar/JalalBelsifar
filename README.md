@@ -8,7 +8,7 @@
   <img src="./Avatar.gif" height="195" alt="Jalal Belsifar" />
 </p>
 
-# 👋 Hi, I'm Jalal Belsifar
+# 👋 Hi, I'm Jalal Belsifar!
 
 <p align="center">
   <picture>
